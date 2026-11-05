@@ -29,7 +29,9 @@ MdeSam/               git submodule -> https://github.com/bowang-lab/MedSAM
 
 ## Requirements
 
-Python 3.10+, PyTorch with CUDA, plus:
+Python 3.10+, PyTorch with CUDA. The reported numbers were produced on an AutoDL
+cloud instance with an NVIDIA GeForce RTX 4090 (24 GB), PyTorch 2.5.1+cu124
+(CUDA 12.4), Python 3.12, plus:
 
 ```
 torch transformers open_clip_torch sam2 opencv-python numpy scipy

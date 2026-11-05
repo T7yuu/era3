@@ -22,9 +22,9 @@ MAX_PROMPT_BOX_RATIO = 0.70
 DATASET_NAME = "PH2_Cross_ISIC_KB"
 BASE_DIR = Path(r"E:/Datasets/PH2/trainx")
 IMAGE_DIR = BASE_DIR
-PROMPT_DIR = Path(r"E:/Datasets/PH2/trainx/prompts_rag_cross_ph2_revised_safe")
+PROMPT_DIR = Path(r"E:/Datasets/PH2/trainx/prompts_rag_cross_ph2_isic_template")
 GT_DIR = Path(r"E:/Datasets/PH2/trainy")
-OUTPUT_DIR = Path(rf"E:/PythonD/ERA3/scripts/V9/outputs_v5_{DATASET_NAME}_revised_safe_{'ensemble' if USE_ENSEMBLE else 'single'}")
+OUTPUT_DIR = Path(rf"E:/PythonD/ERA3/scripts/V9/outputs_v5_{DATASET_NAME}_isic_template_{'ensemble' if USE_ENSEMBLE else 'single'}")
 
 SAM2_MODEL_CFG = Path(r"E:\PythonD\ERA\sam2_weights\config.yaml")
 SAM2_CHECKPOINT = Path(r"E:\PythonD\ERA\sam2_weights\sam2.1_hiera_base_plus.pt")

@@ -17,8 +17,8 @@ ROUTING_TH = 0.50
 
 CLINICAL_PROMPT_TEMPLATES = {
     "ISIC2018": "dermoscopy, melanoma, skin lesion, blue-white veil, atypical pigment network, irregular borders, asymmetry, blotches",
-    # 即使测试 PH2，我们也可以复用 ISIC 的提示词，或者使用专门针对 PH2 皮肤镜的提示词
-    "PH2": "dermoscopy, melanoma, atypical nevus, common nevus, skin lesion, pigment network, dots, globules"
+    # 与 ISIC2018 完全一致：两个队列共用同一份固定临床模板。
+    "PH2": "dermoscopy, melanoma, skin lesion, blue-white veil, atypical pigment network, irregular borders, asymmetry, blotches"
 }
 
 
@@ -103,7 +103,7 @@ def main():
 
     # 🌟 专门为跨域测试创建一个新的 prompt 文件夹，避免覆盖原有的
     # Separate revision output preserves the pre-revision prompts for auditability.
-    PROMPT_DIR = Path(r"E:\Datasets\PH2\trainx\prompts_rag_cross_ph2_revised_safe")
+    PROMPT_DIR = Path(r"E:\Datasets\PH2\trainx\prompts_rag_cross_ph2_isic_template")
     TEXT_LABEL = CLINICAL_PROMPT_TEMPLATES.get(DATASET_NAME, "medical image")
 
     # 🌟 这里的 KB 路径依然指向你原来跑好的 ISIC 知识库
